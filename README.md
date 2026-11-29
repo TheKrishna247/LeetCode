@@ -390,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/TheKrishna247/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/TheKrishna247/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/TheKrishna247/LeetCode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/TheKrishna247/LeetCode/tree/master/0326-power-of-three) |
@@ -512,5 +513,6 @@ A collection of LeetCode questions to ace the coding interview!
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/TheKrishna247/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0237-delete-node-in-a-linked-list](https://github.com/TheKrishna247/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
