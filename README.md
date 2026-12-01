@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/TheKrishna247/LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/TheKrishna247/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/TheKrishna247/LeetCode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/TheKrishna247/LeetCode/tree/master/0012-integer-to-roman) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/TheKrishna247/LeetCode/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/TheKrishna247/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/TheKrishna247/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/TheKrishna247/LeetCode/tree/master/0231-power-of-two) |
@@ -513,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/TheKrishna247/LeetCode/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/TheKrishna247/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0092-reverse-linked-list-ii](https://github.com/TheKrishna247/LeetCode/tree/master/0092-reverse-linked-list-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/TheKrishna247/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
